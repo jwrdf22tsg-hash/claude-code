@@ -15,6 +15,9 @@ cargo run --release
 # ADMIN_EMAIL / ADMIN_PASSWORD (>=12 chars) env vars set the admin; otherwise a random password is printed once at first start.
 # PORT (default 8080), DATA_DIR (default ./data), SECURE_COOKIES=1 behind HTTPS.
 ```
+LAN: `HOST=0.0.0.0 cargo run --release`, then open `http://<your-computer-ip>:8080` from any device on the Wi-Fi
+(allow the port in your firewall; traffic is unencrypted HTTP, so use it for the demo only, with throwaway passwords).
+
 Pages: `/` landing · `/login` · `/dashboard` · `/admin` · `/legal`.
 
 ## Honest limits
