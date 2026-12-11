@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurelia Quantum Bank — Demo</title><meta name="description" content="Aurelia: a post-quantum online bank concept. Demo with virtual funds.">
+<link rel="icon" href="/assets/logo.svg"><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<div id="loader"><div><svg viewBox="0 0 64 64"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cf5ff"/><stop offset="1" stop-color="#ff8ad8"/></linearGradient></defs><path d="M32 4 58 18v28L32 60 6 46V18z" fill="none" stroke="url(#lg)" stroke-width="2.5"/><path d="M32 16 46 24v16L32 48 18 40V24z" fill="none" stroke="url(#lg)" stroke-width="2" style="animation-delay:.4s"/></svg><div class="bar"><i></i></div><div class="pct">SECURING SESSION · <b>000</b></div></div></div>
+<div class="aurora"></div><canvas id="bg"></canvas>
+<nav class="top glass"><a class="brand" href="/"><img src="/assets/logo.svg" alt="">Aurelia</a>
+<div class="links"><a href="#services">Services</a><a href="#world">Worldwide</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#about">About</a><a href="/legal">Legal</a><a class="btn sm" href="/login">Sign in</a><a class="btn sm primary" href="/login#register">Open account</a></div></nav>
+
+<section class="hero">
+  <div>
+    <div class="eyebrow rv">Post-quantum banking concept · Demo</div>
+    <h1 class="split">Money that moves at <em class="grad" style="font-style:normal">the speed of light.</em></h1>
+    <p class="lead rv" style="--i:4;margin-top:24px">Send euros across Europe in seconds and anywhere in the world in a few clicks — protected by ML-DSA signatures designed to withstand quantum computers.</p>
+    <div class="cta rv" style="--i:6"><a class="btn primary" href="/login#register">Open a demo account →</a><a class="btn" href="#security">How we secure it</a></div>
+    <div class="grid g3 rv" style="--i:8;margin-top:56px;grid-template-columns:repeat(3,1fr)">
+      <div class="stat"><b data-count="16">0</b><span>currencies</span></div><div class="stat"><b data-count="36">0</b><span>SEPA countries</span></div><div class="stat"><b data-count="65">0</b><span>ML-DSA level</span></div></div>
+  </div>
+  <div class="hero-visual rv" style="--i:3">
+    <div class="glass card3d a" data-tilt><div style="display:flex;justify-content:space-between"><b>Aurelia</b><span class="tag">Demo</span></div><div class="chip"></div><div><div class="mono" style="letter-spacing:.2em">4921 ···· ···· 0137</div><div style="color:var(--mut);font-size:13px;margin-top:4px">VIRTUAL FUNDS ONLY</div></div></div>
+    <div class="glass card3d b" data-tilt><div style="color:var(--mut);font-size:13px">Sent just now</div><div style="font-size:34px;font-weight:800">−€1,250.00</div><div style="display:flex;justify-content:space-between"><span>→ Mumbai</span><span class="tag ok">✓ Signed ML-DSA-65</span></div></div>
+  </div>
+</section>
+
+<div class="marquee"><div>SEPA INSTANT ✦ SWIFT ✦ 16 CURRENCIES ✦ ML-DSA-65 ✦ SHA3-256 ✦ ARGON2ID ✦ ZERO-TRUST ✦ LIQUID GLASS ✦ SEPA INSTANT ✦ SWIFT ✦ 16 CURRENCIES ✦ ML-DSA-65 ✦ SHA3-256 ✦ ARGON2ID ✦ ZERO-TRUST ✦ LIQUID GLASS ✦ </div></div>
+
+<section id="services"><div class="eyebrow rv">Services</div><h2 class="rv">Everything a bank does.<br><span class="grad">None of the friction.</span></h2>
+<div class="grid g3" style="margin-top:40px">
+<div class="glass pad rv" style="--i:0" data-tilt><div class="ico">€</div><h3>SEPA transfers</h3><p style="color:var(--mut)">Euro payments across 36 countries with IBAN checksum validation before a cent moves.</p></div>
+<div class="glass pad rv" style="--i:1" data-tilt><div class="ico">🌍</div><h3>Worldwide SWIFT</h3><p style="color:var(--mut)">Send to 16 currencies with a transparent quote — fee and converted amount shown before you confirm.</p></div>
+<div class="glass pad rv" style="--i:2" data-tilt><div class="ico">⚡</div><h3>Instant internal</h3><p style="color:var(--mut)">Aurelia-to-Aurelia transfers settle immediately, 24/7.</p></div>
+<div class="glass pad rv" style="--i:3" data-tilt><div class="ico">👁</div><h3>Live balance</h3><p style="color:var(--mut)">Watch your balance and full statement update in real time, with every movement logged.</p></div>
+<div class="glass pad rv" style="--i:4" data-tilt><div class="ico">🛡</div><h3>Operations review</h3><p style="color:var(--mut)">Outgoing external payments are reviewed by our operations desk, who can approve, reject or freeze.</p></div>
+<div class="glass pad rv" style="--i:5" data-tilt><div class="ico">🧾</div><h3>Verifiable ledger</h3><p style="color:var(--mut)">Every event is hash-chained and signed — anyone can check the head of the chain on this page.</p></div></div></section>
+
+<section id="world"><div class="eyebrow rv">Worldwide</div><h2 class="rv">One origin.<br><span class="grad">Every corner of the map.</span></h2><canvas id="globe" class="rv"></canvas></section>
+
+<section id="security"><div class="eyebrow rv">Quantum-resistant security</div><h2 class="rv">Built for the <span class="grad">post-quantum</span> era.</h2>
+<p class="lead rv">Today's signatures (RSA, ECDSA) are breakable by a large quantum computer. Aurelia signs its ledger with <b>ML-DSA-65</b>, the NIST FIPS 204 lattice standard.</p>
+<div class="grid g2" style="margin-top:40px">
+<div class="glass pad rv"><h3>Live attestation</h3><table class="mono" style="margin-top:14px;font-size:13px"><tr><td>Signature</td><td id="sec-sig">…</td></tr><tr><td>Ledger blocks</td><td id="sec-blocks">…</td></tr><tr><td>Chain head (SHA3-256)</td><td id="sec-head">…</td></tr><tr><td>Public-key fingerprint</td><td id="sec-fp">…</td></tr><tr><td>Chain integrity</td><td id="sec-valid" class="pos">…</td></tr></table></div>
+<div class="glass pad rv" style="--i:2"><h3>The stack</h3><ul style="list-style:none;margin-top:14px;color:var(--mut)"><li>✦ <b style="color:#fff">ML-DSA-65</b> signed, SHA3-256 hash-chained ledger</li><li>✦ <b style="color:#fff">Argon2id</b> password hashing</li><li>✦ HttpOnly, SameSite=Strict sessions · CSRF header</li><li>✦ Strict CSP, no third-party scripts</li><li>✦ Login throttling and account freeze</li></ul>
+<p style="margin-top:16px;font-size:13px;color:var(--warn)">Honest note: this is a prototype. The ML-DSA crate is unaudited and traffic encryption (TLS) must be provided by your deployment — see README.</p></div></div></section>
+
+<section id="plans"><div class="eyebrow rv">Plans</div><h2 class="rv">Simple, <span class="grad">transparent</span> pricing.</h2><p class="lead rv">Illustrative prices for the demo — no real charges.</p>
+<div class="grid g3" style="margin-top:44px;align-items:stretch">
+<div class="glass pad plan rv" data-tilt><h3>Essential</h3><div class="price">€0<small style="font-size:14px;color:var(--mut)"> /mo</small></div><ul><li>1 EUR account</li><li>Free SEPA &amp; internal transfers</li><li>SWIFT: €2 + 0.5%</li></ul><a class="btn" href="/login#register">Start free</a></div>
+<div class="glass pad plan hot rv" style="--i:1" data-tilt><span class="tag ok">Most popular</span><h3>Prime</h3><div class="price">€9<small style="font-size:14px;color:var(--mut)"> /mo</small></div><ul><li>Everything in Essential</li><li>Priority review queue</li><li>Virtual cards</li></ul><a class="btn primary" href="/login#register">Choose Prime</a></div>
+<div class="glass pad plan rv" style="--i:2" data-tilt><h3>Black</h3><div class="price">€29<small style="font-size:14px;color:var(--mut)"> /mo</small></div><ul><li>Everything in Prime</li><li>Dedicated relationship manager</li><li>Higher limits</li></ul><a class="btn" href="/login#register">Choose Black</a></div></div></section>
+
+<section id="about"><div class="eyebrow rv">About</div><h2 class="rv">A European bank concept<br><span class="grad">for the quantum age.</span></h2>
+<p class="lead rv">Aurelia is a design and engineering prototype of a pan-European online bank. It is not a licensed credit institution, holds no deposits, and every balance on this site is simulated.</p>
+<div class="grid g3" style="margin-top:36px"><div class="glass pad rv"><b style="font-size:40px" class="grad" data-count="36">0</b><p style="color:var(--mut)">SEPA countries reachable</p></div><div class="glass pad rv" style="--i:1"><b style="font-size:40px" class="grad">24/7</b><p style="color:var(--mut)">Internal settlement</p></div><div class="glass pad rv" style="--i:2"><b style="font-size:40px" class="grad">100%</b><p style="color:var(--mut)">Rust backend</p></div></div></section>
+
+<section style="text-align:center"><h2 class="rv">Ready to <span class="grad">watch your money move?</span></h2><div class="rv" style="--i:2"><a class="btn primary" href="/login#register" style="font-size:18px;padding:16px 34px">Open a demo account</a></div></section>
+
+<footer><p>Aurelia Quantum Bank is a demonstration. Not a bank, payment institution or e-money issuer; no real money is held or moved. Names, rates and prices are illustrative.</p>
+<p style="margin-top:10px"><a href="/legal#terms">Terms</a> · <a href="/legal#privacy">Privacy</a> · <a href="/legal#notice">Legal notice</a> · <a href="/legal#risk">Security disclosure</a></p></footer>
+<div class="demo-banner">DEMO — virtual funds only. No real money.</div>
+<script src="/assets/fx.js"></script><script src="/assets/landing.js"></script></body></html>
